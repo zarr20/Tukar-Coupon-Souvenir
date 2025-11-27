@@ -18,7 +18,7 @@ export default function ScannerSlug() {
                         <BarcodeScannerComponent
                             width="100%"
                             height={300}
-                            onUpdate={(err, result) => {
+                            onUpdate={(_, result) => {
                                 if (result) {
                                     setSlug(result.getText());
                                 }
